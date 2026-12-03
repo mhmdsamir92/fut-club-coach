@@ -21,7 +21,9 @@ Ultimate Team (FUT) is a mode in EA SPORTS FC where you build your own team from
 | 🗂️ **Club workbook** | Builds one spreadsheet that holds your whole club, your plans and your to-do list |
 | 🔄 **Club sync** | Reads your club from FUTBIN or FUT.GG after you import it there |
 | 🧠 **Target squad** | Finds your best possible XI, using the rating of each player in his exact role and slot, with the right chemistry style |
-| 🧩 **SBCs** | Plans which untradeable cards go into each SBC, and which ones to keep |
+| 🗺️ **Formation search** | Compares the best squad for every formation at different budgets, so you see what extra coins really buy |
+| 🧩 **SBCs** | Plans which cards go into each SBC (untradeable first, never your valuable cards), and which ones to keep |
+| 🛒 **Smart buying** | Checks a card's price history and live upgrade chances before you buy, and suggests a bid price |
 | 📈 **Evolutions** | Tells you which evos are really worth it for your squad |
 | 🎯 **Objectives & rewards** | Tracks objectives, Season Pass rewards, token stores and the Gallery |
 | 💰 **Trading** | Lists cards you can sell and the price to sell them at |
@@ -49,7 +51,7 @@ Just say:
 Set up my FUT club coach
 ```
 
-The coach asks a few quick questions (platform, goals, formation, coins and tokens), builds your workbook, syncs your club and gives you your first to-do list.
+The coach asks a few quick questions (platform, goals, formation and preferences, coins and tokens), builds your workbook, syncs your club and gives you your first to-do list.
 
 After opening packs, import your club again on FUTBIN or FUT.GG and tell the coach `sync`.
 
@@ -80,7 +82,9 @@ Written for **FC 27**. For a new game, update the year in the site links and re-
 - 🗂️ **ملف واحد لناديك:** شيت فيه ناديك كله وخططك وقايمة المهام.
 - 🔄 **مزامنة النادي:** بيقرا ناديك من FUTBIN أو FUT.GG.
 - 🧠 **التشكيلة المثالية:** بيختار أحسن تشكيلة حسب تقييم كل لاعب في مركزه ودوره بالظبط، ومعاه الـ chemistry style المناسب.
-- 🧩 **التحديات (SBCs):** بيحدد أنهي كروت تدخل في كل تحدي، وأنهي تحتفظ بيها.
+- 🗺️ **مقارنة الخطط:** بيقارن أحسن تشكيلة لكل خطة بميزانيات مختلفة، عشان تعرف الكوينز الزيادة هتجيبلك إيه فعلًا.
+- 🧩 **التحديات (SBCs):** بيحدد أنهي كروت تدخل في كل تحدي (الكروت اللي مبتتباعش الأول، وعمره ما يحط كروتك الغالية)، وأنهي تحتفظ بيها.
+- 🛒 **الشرا الذكي:** قبل ما تشتري، بيبص على تاريخ سعر الكارت وفرصة إنه يتطور، ويقولك تعمل bid بكام.
 - 📈 **التطويرات (Evos):** بيقولك أنهي تطوير يستاهل فعلًا.
 - 🎯 **المهام والمكافآت:** بيتابع الـ Objectives والـ Season Pass ومتاجر التوكنز.
 - 💰 **البيع والشرا:** بيطلعلك الكروت اللي ممكن تبيعها وبكام.
