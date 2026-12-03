@@ -28,6 +28,7 @@ Ultimate Team (FUT) is a mode in EA SPORTS FC where you build your own team from
 | 🎯 **Objectives & rewards** | Tracks objectives, Season Pass rewards, token stores and the Gallery |
 | 💰 **Trading** | Lists cards you can sell and the price to sell them at |
 | ✅ **Daily to-do list** | Gives you a clear, prioritised list of actions with deadlines |
+| ⚡ **Live plan** | Pick another squad and the SBC plan, to-do list and notes follow it by themselves |
 
 Every recommendation comes with a link that proves the rating, so you can check it yourself.
 
@@ -89,6 +90,7 @@ Written for **FC 27**. For a new game, update the year in the site links and re-
 - 🎯 **المهام والمكافآت:** بيتابع الـ Objectives والـ Season Pass ومتاجر التوكنز.
 - 💰 **البيع والشرا:** بيطلعلك الكروت اللي ممكن تبيعها وبكام.
 - ✅ **قايمة مهام يومية:** خطوات واضحة ومرتبة بمواعيدها.
+- ⚡ **خطة بتتحدث لوحدها:** لما تختار تشكيلة تانية، خطة التحديات وقايمة المهام والملاحظات بتتغير معاها لوحدها.
 
 وكل ترشيح معاه لينك يثبت التقييم، عشان تتأكد بنفسك.
 
